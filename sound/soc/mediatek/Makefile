@@ -43,6 +43,7 @@ obj-$(CONFIG_SND_SOC_MT6885) += mt6885/
 obj-$(CONFIG_SND_SOC_MT6781) += mt6781/
 obj-$(CONFIG_SND_SOC_AW87519) += aw87519/
 #ifdef ODM_HQ_EDIT
+obj-$(CONFIG_SND_SOC_SIA81XX) += sia81xx_space/
 obj-$(CONFIG_SND_SOC_AW87319) += aw87319_space/
 #endif
 
